@@ -1,10 +1,15 @@
 def shellSort(alist):
-    """Determine and reduce the gap sizes."""
+    """Determine gaps and sublist starting positions."""
 
     gap = len(alist) // 2
 
     while gap > 0:
         print("Current gap:", gap)
+
+        # determines the starting index of every sublist for the current gap.
+        for start in range(gap):
+            print("Starting position:", start)
+
         gap = gap // 2
 
 
