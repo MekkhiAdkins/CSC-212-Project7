@@ -1,17 +1,16 @@
 def shellSort(alist):
-    """Determine gaps and sublist starting positions."""
+    """Sort a list using the Shell Sort algorithm."""
 
     gap = len(alist) // 2
 
     while gap > 0:
-        print("Current gap:", gap)
 
-        # determines the starting index of every sublist for the current gap.
         for start in range(gap):
-            print("Starting position:", start)
+            gapInsertionSort(alist, start, gap)
+
+        print("After gap", gap, ":", alist)
 
         gap = gap // 2
-
 
 def gapInsertionSort(alist, start, gap):
     """Sort a sublist using gapped insertion sort."""
@@ -30,6 +29,6 @@ def gapInsertionSort(alist, start, gap):
         
 alist = [12, 7, 9, 4, 2, 8, 5, 1]
 
-print("Before:", alist)
-gapInsertionSort(alist, 0, 4)
-print("After:", alist)
+print("Original list:", alist)
+shellSort(alist)
+print("Sorted list:", alist)
