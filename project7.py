@@ -27,8 +27,20 @@ def gapInsertionSort(alist, start, gap):
         # Insert the saved value
         alist[position] = currentvalue
         
-alist = [12, 7, 9, 4, 2, 8, 5, 1]
+# Discussion Question 7 - Reverse order
+alist = [10, 9, 8, 7, 6, 5, 4, 3, 2, 1]
 
+print("Question 7 - Reverse Order")
+print("Original list:", alist)
+shellSort(alist)
+print("Sorted list:", alist)
+
+print()
+
+# Discussion Question 8 - Characters
+alist = ['P', 'Y', 'T', 'H', 'O', 'N']
+
+print("Question 8 - Characters")
 print("Original list:", alist)
 shellSort(alist)
 print("Sorted list:", alist)
