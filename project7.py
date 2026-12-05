@@ -13,6 +13,23 @@ def shellSort(alist):
         gap = gap // 2
 
 
-# Test the function
+def gapInsertionSort(alist, start, gap):
+    """Sort a sublist using gapped insertion sort."""
+
+    for i in range(start + gap, len(alist), gap):
+        currentvalue = alist[i]
+        position = i
+
+        # Shift larger values forward
+        while position >= gap and alist[position - gap] > currentvalue:
+            alist[position] = alist[position - gap]
+            position = position - gap
+
+        # Insert the saved value
+        alist[position] = currentvalue
+        
 alist = [12, 7, 9, 4, 2, 8, 5, 1]
-shellSort(alist)
+
+print("Before:", alist)
+gapInsertionSort(alist, 0, 4)
+print("After:", alist)
