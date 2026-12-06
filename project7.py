@@ -1,6 +1,29 @@
+"""
+Author: Mekkhi Adkins
+Course: CSC 212 - Data Structures
+Programming Assignment: Project 7
+
+Program Description:
+This program implements the Shell Sort algorithm to sort
+lists in ascending order using decreasing gap sizes.
+The program demonstrates the algorithm using two datasets
+from the textbook discussion questions.
+
+Reference:
+Runestone Academy - 6.10. The Shell Sort
+"""
+
 def shellSort(alist):
     """Sort a list using the Shell Sort algorithm."""
+    """
+    Sort a list in ascending order using decreasing gaps.
 
+    Parameter:
+        alist: A list of comparable elements.
+
+    Returns:
+        None. The original list is modified directly.
+    """
     gap = len(alist) // 2
 
     while gap > 0:
@@ -13,7 +36,17 @@ def shellSort(alist):
         gap = gap // 2
 
 def gapInsertionSort(alist, start, gap):
-    """Sort a sublist using gapped insertion sort."""
+        """
+    Sort a sublist using gapped insertion sort.
+
+    Parameters:
+        alist: The original list.
+        start: The starting index of the sublist.
+        gap: The distance between sublist elements.
+
+    Returns:
+        None. The original list is modified directly.
+    """
 
     for i in range(start + gap, len(alist), gap):
         currentvalue = alist[i]
