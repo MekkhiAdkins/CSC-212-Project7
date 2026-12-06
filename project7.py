@@ -14,7 +14,6 @@ Runestone Academy - 6.10. The Shell Sort
 """
 
 def shellSort(alist):
-    """Sort a list using the Shell Sort algorithm."""
     """
     Sort a list in ascending order using decreasing gaps.
 
@@ -36,7 +35,7 @@ def shellSort(alist):
         gap = gap // 2
 
 def gapInsertionSort(alist, start, gap):
-        """
+    """
     Sort a sublist using gapped insertion sort.
 
     Parameters:
